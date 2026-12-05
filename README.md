@@ -3,9 +3,7 @@
 **A unified catalogue of metagenome-assembled genomes from human gut,
 non-human animal gut, and environmental sources.**
 
-<p align="center">
-  <img src="" alt="UniMAG processing pipeline: collection, QC, dereplication, classification, annotation, and chimera detection" width="100%">
-</p>
+
 
 UniMAG compiles **581,271 quality-controlled MAGs** from published studies
 and public catalogues across three habitat categories:
