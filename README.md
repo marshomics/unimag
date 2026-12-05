@@ -7,7 +7,7 @@ non-human animal gut, and environmental sources.**
   <img src="unimag_pipeline.jpg" alt="UniMAG processing pipeline: collection, QC, dereplication, classification, annotation, and chimera detection" width="100%">
 </p>
 
-UniMAG compiles **581,395 quality-controlled MAGs** from published studies
+UniMAG compiles **581,271 quality-controlled MAGs** from published studies
 and public catalogues across three habitat categories:
 
 | Source | MAGs |
