@@ -3,7 +3,19 @@
 **A unified catalogue of metagenome-assembled genomes from human gut,
 non-human animal gut, and environmental sources.**
 
-
+> [!IMPORTANT]
+> **UniMAG Service Availability**
+>
+> The UniMAG website is currently inaccessible due to a recent
+> cyberattack on the university. We hope to restore access soon.
+>
+> UniMAG datasets can alternatively be downloaded via our S3 storage.
+> However, the S3 service is currently undergoing maintenance and
+> is expected to be available again on **11 December 2026**.
+>
+> We apologize for the inconvenience and appreciate your patience.
+>
+> — The UniMAG Team
 
 UniMAG compiles **581,271 quality-controlled MAGs** from published studies
 and public catalogues across three habitat categories:
