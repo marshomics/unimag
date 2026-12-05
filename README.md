@@ -13,9 +13,9 @@ and public catalogues across three habitat categories:
 | Source | MAGs |
 |---|---:|
 | Human gut | 342,875 |
-| Non-human animal gut | 142,133 |
+| Non-human animal gut | 142,059 |
 | Environmental | 96,337 |
-| **Total** | **581,345** |
+| **Total** | **581,271** |
 
 All genomes were de-duplicated with Mash, quality-filtered against
 [MIMAG](https://www.nature.com/articles/nbt.3893) standards, taxonomically
@@ -66,7 +66,7 @@ s3://magdb/
 │   ├── human_gbk/              # GenBank annotation (.gbk)
 │   ├── human_gff/              # GFF3 annotation (.gff)
 │   └── human_tsv/              # per-CDS annotation (.tsv)
-├── animal/                     # 142,133 MAGs (same six subfolders)
+├── animal/                     # 142,059 MAGs (same six subfolders)
 ├── environmental/              # 96,337 MAGs (same six subfolders)
 ├── kofams/                     # KEGG Orthology assignments (KOfamscan)
 │   ├── human.txt               # 38.67 GB
