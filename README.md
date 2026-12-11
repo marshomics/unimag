@@ -11,7 +11,7 @@ non-human animal gut, and environmental sources.**
 >
 > UniMAG datasets can alternatively be downloaded via our S3 storage.
 > However, the S3 service is currently undergoing maintenance and
-> is expected to be available again on **11 December 2026**.
+> is expected to be available again on **15 December 2026**.
 >
 > We apologize for the inconvenience and appreciate your patience.
 >
