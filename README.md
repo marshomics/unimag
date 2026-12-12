@@ -3,6 +3,7 @@
 **A unified catalogue of metagenome-assembled genomes from human gut,
 non-human animal gut, and environmental sources.**
 
+> [!IMPORTANT]
 > **UniMAG Service Availability — Update (12 December 2026)**
 >
 > The UniMAG website is temporarily restricted to the University of
