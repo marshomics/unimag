@@ -3,15 +3,16 @@
 **A unified catalogue of metagenome-assembled genomes from human gut,
 non-human animal gut, and environmental sources.**
 
-> [!IMPORTANT]
-> **UniMAG Service Availability**
+> **UniMAG Service Availability — Update (12 December 2026)**
 >
-> The UniMAG website is currently inaccessible due to a recent
-> cyberattack on the university. We hope to restore access soon.
+> The UniMAG website is temporarily restricted to the University of
+> Tübingen's internal network while security measures are being
+> applied in response to the recent cyberattack. Public access will
+> be restored once those measures are in place.
 >
-> UniMAG datasets can alternatively be downloaded via our S3 storage.
-> However, the S3 service is currently undergoing maintenance and
-> is expected to be available again on **15 December 2026**.
+> In the meantime, UniMAG datasets can be downloaded directly from
+> our S3 storage — the maintenance window has ended and S3 is now
+> fully accessible. See the download instructions below.
 >
 > We apologize for the inconvenience and appreciate your patience.
 >
