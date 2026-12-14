@@ -85,11 +85,11 @@ s3://magdb/
 ├── environmental/              # 96,337 MAGs (same six subfolders)
 ├── kofams/                     # KEGG Orthology assignments (KOfamscan)
 │   ├── human.txt               # 38.67 GB
-│   ├── animal.txt              # 14.46 GB
+│   ├── animal.txt              # 14.45 GB
 │   └── environmental.txt       # 13.51 GB
 └── defense_systems/            # Anti-phage defence systems (DefenseFinder)
     ├── human.tsv               # 334.91 MB
-    ├── animal.tsv              # 147.84 MB
+    ├── animal.tsv              # 147.8 MB
     └── environmental.tsv       # 66.11 MB
 ```
 
